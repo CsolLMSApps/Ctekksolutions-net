@@ -19,10 +19,15 @@ src/
 │   ├── services/page.tsx   # Services page
 │   ├── platforms/page.tsx  # Platforms page
 │   ├── education/page.tsx  # AI Education page
-│   ├── jobs/page.tsx       # Internal careers page
-│   ├── insights/page.tsx   # Blog/insights page
+│   ├── jobs/page.tsx       # Careers listing
+│   ├── apply/page.tsx      # Job application form
+│   ├── insights/page.tsx   # Blog index + 6 article pages
 │   ├── about/page.tsx      # About page
-│   └── contact/page.tsx    # Contact page
+│   ├── contact/page.tsx    # Contact page
+│   ├── investors/page.tsx  # Investors page
+│   ├── privacy, terms, cookies, accessibility/  # Legal pages
+│   └── not-found.tsx       # 404 page
+│   (each route also has a layout.tsx for per-page SEO metadata)
 ├── components/
 │   ├── Header.tsx          # Navigation with mobile menu + dark mode
 │   ├── Footer.tsx          # Footer with newsletter signup
@@ -117,7 +122,7 @@ NEXT_PUBLIC_GA_ID=G-XXXXXXXXXX
 
 ## Customization Notes
 - **Logo:** Replace the text logo in `Header.tsx` with your actual logo image
-- **OG Image:** Add `/public/og-image.png` (1200x630px) for social sharing
+- **OG Image:** Branded source is at `/public/og-image.svg` (1200x630). Convert to `og-image.png` (referenced by `layout.tsx`) before deploy — e.g. `npx sharp-cli -i public/og-image.svg -o public/og-image.png` or any SVG-to-PNG tool.
 - **Favicon:** Replace `/public/favicon.ico` with your brand favicon
 - **Colors:** Primary colors defined in `globals.css` (blue-600 based)
 - **Testimonials:** Update placeholder testimonials in `page.tsx`

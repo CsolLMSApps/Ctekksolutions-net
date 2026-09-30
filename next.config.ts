@@ -41,17 +41,24 @@ const nextConfig: NextConfig = {
         basePath: false,
       },
       {
-        source: '/products/:slug*',
+        source: '/products/:slug+',
         destination: '/platforms',
         permanent: true,
       },
 
-      // Service sub-pages → /services
+      // Service sub-pages → /services (slug+ requires at least one segment, so bare /services isn't caught in its own redirect loop)
       {
-        source: '/services/:slug*',
+        source: '/services/:slug+',
         destination: '/services',
         permanent: true,
       },
+
+      // Legacy WordPress site URLs (still getting real traffic per GA — 228 views/quarter were 404ing)
+      { source: '/industries', destination: '/services', permanent: true },
+      { source: '/about-us', destination: '/about', permanent: true },
+      { source: '/company-profile', destination: '/about', permanent: true },
+      { source: '/privacy-policy', destination: '/privacy', permanent: true },
+      { source: '/pricing', destination: '/contact', permanent: true },
 
       // Common alternative URLs
       { source: '/careers', destination: '/jobs', permanent: true },

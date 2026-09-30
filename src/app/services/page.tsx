@@ -172,7 +172,7 @@ export default function ServicesPage() {
                       ))}
                     </ul>
                     <a
-                      href="#contact"
+                      href="/contact"
                       className="inline-flex items-center gap-2 text-[#10A37F] hover:text-[#0D8B6B] font-semibold transition-colors"
                     >
                       {service.cta}

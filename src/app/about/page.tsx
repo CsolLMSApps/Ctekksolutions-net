@@ -199,7 +199,7 @@ export default function AboutPage() {
             >
               <h4 className="font-bold text-gray-900 text-sm mb-3">CTekk Solutions</h4>
               <div className="text-xs text-gray-600 space-y-2">
-                <div>14800 Quorum Drive, Suite 285, Dallas, TX 75254</div>
+                <div>14800 Quorum Drive, Suite 285, Dallas, Texas 75254, USA</div>
                 <div>408-471-7753</div>
                 <div><a href="mailto:contact@ctekk.com" className="text-[#10A37F] hover:underline">contact@ctekk.com</a></div>
                 <div className="pt-2 border-t border-gray-200">Monday–Friday: 9am–5pm CST</div>
@@ -514,7 +514,7 @@ export default function AboutPage() {
                 <div className="bg-gray-300 h-32 rounded mb-3 flex items-center justify-center text-gray-600 text-xs">
                   <span>Dallas, Texas</span>
                 </div>
-                <p className="text-xs text-gray-700 mb-3">14800 Quorum Drive, Suite 285, Dallas, TX 75254</p>
+                <p className="text-xs text-gray-700 mb-3">14800 Quorum Drive, Suite 285, Dallas, Texas 75254, USA</p>
                 <Link href="https://maps.google.com/?q=14800+Quorum+Drive,+Dallas,+TX+75254" target="_blank" className="w-full block text-center bg-[#10A37F] text-white text-xs font-bold py-2 rounded hover:bg-emerald-600 transition-colors">
                   Open in Maps
                 </Link>
@@ -572,7 +572,7 @@ export default function AboutPage() {
               </div>
               <p className="text-gray-400 text-sm mb-4">Strategic leadership, enterprise sales, client success, and product direction. Where relationships are built and strategy is set.</p>
               <div className="text-xs text-gray-500 space-y-1">
-                <p>14800 Quorum Drive, Suite 285, Dallas, TX 75254</p>
+                <p>14800 Quorum Drive, Suite 285, Dallas, Texas 75254, USA</p>
                 <p>408-471-7753</p>
               </div>
             </motion.div>

@@ -174,7 +174,7 @@ export default function Footer() {
                   <div className="flex items-start gap-2 mb-3">
                     <MapPin size={14} className="flex-shrink-0 mt-0.5 text-gray-600" />
                     <span className="text-xs text-gray-400">
-                      14800 Quorum Drive, Suite 285, Dallas, TX 75254
+                      14800 Quorum Drive, Suite 285, Dallas, Texas 75254, USA
                     </span>
                   </div>
                   <a

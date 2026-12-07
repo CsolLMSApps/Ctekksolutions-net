@@ -260,17 +260,22 @@ export default function ContactPage() {
               <p className="text-[10px] font-semibold text-[#6B7280] uppercase tracking-wider mb-3">OUR OFFICE</p>
               <div className="space-y-3">
                 <div>
+                  <p className="text-[10px] font-semibold text-[#10A37F] uppercase tracking-wider mb-1">Dallas, Texas, USA</p>
                   <p className="font-semibold text-[#111] dark:text-white text-sm">C Tekk Solutions Inc.</p>
                   <p className="text-xs text-[#6B7280] mt-1">14800 Quorum Drive, Suite 285</p>
-                  <p className="text-xs text-[#6B7280]">Dallas, TX 75254</p>
+                  <p className="text-xs text-[#6B7280]">Dallas, Texas 75254, USA</p>
                   <a href="tel:408-471-7753" className="text-xs text-[#10A37F] hover:underline mt-1 block">408-471-7753</a>
-                  <a href="mailto:info@ctekksolutions.net" className="text-xs text-[#10A37F] hover:underline block">info@ctekksolutions.net</a>
                 </div>
                 <div className="border-t border-[#E5E7EB] dark:border-[#2D2D2D] pt-3">
-                  <p className="font-semibold text-[#111] dark:text-white text-sm">Mysuru, India</p>
+                  <p className="text-[10px] font-semibold text-[#10A37F] uppercase tracking-wider mb-1">Mysuru, India</p>
+                  <p className="font-semibold text-[#111] dark:text-white text-sm">C Tekk Solutions Inc.</p>
                   <p className="text-xs text-[#6B7280] mt-1">2nd Floor, 442, Jayachamarajendra Rd, Vijayanagar 1st Stage</p>
                   <p className="text-xs text-[#6B7280]">Mysuru, Karnataka 570017, India</p>
                   <a href="tel:+917676666844" className="text-xs text-[#10A37F] hover:underline mt-1 block">+91 76766 66844</a>
+                </div>
+                <div className="border-t border-[#E5E7EB] dark:border-[#2D2D2D] pt-3">
+                  <p className="text-[10px] font-semibold text-[#10A37F] uppercase tracking-wider mb-1">Email</p>
+                  <a href="mailto:info@ctekksolutions.net" className="text-xs text-[#10A37F] hover:underline block">info@ctekksolutions.net</a>
                 </div>
                 <div className="border-t border-[#E5E7EB] dark:border-[#2D2D2D] pt-3">
                   <p className="text-[10px] text-[#6B7280]">Mon–Fri, 9 AM – 6 PM CST</p>

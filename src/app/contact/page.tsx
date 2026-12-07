@@ -267,6 +267,12 @@ export default function ContactPage() {
                   <a href="mailto:info@ctekksolutions.net" className="text-xs text-[#10A37F] hover:underline block">info@ctekksolutions.net</a>
                 </div>
                 <div className="border-t border-[#E5E7EB] dark:border-[#2D2D2D] pt-3">
+                  <p className="font-semibold text-[#111] dark:text-white text-sm">Mysuru, India</p>
+                  <p className="text-xs text-[#6B7280] mt-1">2nd Floor, 442, Jayachamarajendra Rd, Vijayanagar 1st Stage</p>
+                  <p className="text-xs text-[#6B7280]">Mysuru, Karnataka 570017, India</p>
+                  <a href="tel:+917676666844" className="text-xs text-[#10A37F] hover:underline mt-1 block">+91 76766 66844</a>
+                </div>
+                <div className="border-t border-[#E5E7EB] dark:border-[#2D2D2D] pt-3">
                   <p className="text-[10px] text-[#6B7280]">Mon–Fri, 9 AM – 6 PM CST</p>
                 </div>
               </div>

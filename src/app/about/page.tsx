@@ -590,6 +590,11 @@ export default function AboutPage() {
                 </div>
               </div>
               <p className="text-gray-400 text-sm mb-4">Full-stack engineering, platform development, QA, and 24/7 technical operations. Where products are built and shipped.</p>
+              <div className="text-xs text-gray-500 space-y-1">
+                <p>2nd Floor, 442, Jayachamarajendra Rd, Vijayanagar 1st Stage</p>
+                <p>Mysuru, Karnataka 570017, India</p>
+                <p>+91 76766 66844</p>
+              </div>
             </motion.div>
           </div>
         </div>

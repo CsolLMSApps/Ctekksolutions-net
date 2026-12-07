@@ -186,6 +186,24 @@ export default function Footer() {
                   </a>
                 </div>
 
+                {/* Mysuru */}
+                <div>
+                  <h5 className="text-xs font-semibold text-gray-300 mb-2">Mysuru India</h5>
+                  <div className="flex items-start gap-2 mb-3">
+                    <MapPin size={14} className="flex-shrink-0 mt-0.5 text-gray-600" />
+                    <span className="text-xs text-gray-400">
+                      2nd Floor, 442, Jayachamarajendra Rd, Vijayanagar 1st Stage, Mysuru, Karnataka 570017, India
+                    </span>
+                  </div>
+                  <a
+                    href="tel:+917676666844"
+                    className="flex items-center gap-2 text-xs text-gray-400 hover:text-[#10A37F] transition-colors duration-200"
+                  >
+                    <Phone size={12} className="flex-shrink-0" />
+                    +91 76766 66844
+                  </a>
+                </div>
+
                 {/* Email */}
                 <a
                   href="mailto:info@ctekksolutions.net"

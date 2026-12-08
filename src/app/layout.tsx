@@ -92,7 +92,7 @@ const jsonLd = {
   },
   sameAs: [
     "https://www.linkedin.com/company/c-tekk-solutions",
-    "https://twitter.com/ctekksolutions",
+    "https://x.com/ctekksolutions",
   ],
 };
 

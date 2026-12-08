@@ -64,7 +64,7 @@ export default function Footer() {
                   <Linkedin size={20} />
                 </a>
                 <a
-                  href="https://twitter.com/ctekksolutions"
+                  href="https://x.com/ctekksolutions"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="text-gray-500 hover:text-[#10A37F] transition-colors duration-200"

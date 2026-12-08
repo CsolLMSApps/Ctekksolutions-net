@@ -13,6 +13,7 @@ import {
   TrendingUp,
   Lock,
   Sparkles,
+  Mail,
 } from 'lucide-react';
 import { SectionHeading } from '../../components/SectionHeading';
 import { CTASection } from '../../components/CTASection';
@@ -31,12 +32,12 @@ const platforms = [
     icon: Briefcase,
     color: '#10A37F',
     description:
-      'Premier job board for the Dallas-Fort Worth metroplex connecting top tech talent with leading employers',
+      'Dallas-Fort Worth IT job board that brings direct employer postings and listings from Indeed, LinkedIn, Glassdoor and ZipRecruiter into one search',
     features: [
-      'Local DFW job listings',
-      'AI-powered job matching',
-      'Resume builder tools',
-      'Employer dashboard',
+      'Filter by on-site, remote or hybrid',
+      'Job alerts for matching openings',
+      'Direct and aggregated listings',
+      'Employers can post jobs',
     ],
   },
   {
@@ -45,12 +46,12 @@ const platforms = [
     icon: GraduationCap,
     color: '#7C3AED',
     description:
-      'Comprehensive platform for OPT/CPT students and H1B professionals seeking opportunities',
+      'Platform for OPT and STEM students and job seekers: guidance, job search help and employer connections',
     features: [
-      'OPT/CPT job matching',
-      'Immigration support resources',
-      'Career guidance',
-      'Employer connections',
+      'OPT and STEM extension guidance',
+      'Visa-friendly job search help',
+      'Employer job posting',
+      'Pro subscription',
     ],
   },
   {
@@ -59,12 +60,12 @@ const platforms = [
     icon: BookOpen,
     color: '#F97316',
     description:
-      'Cutting-edge AI education platform with hands-on courses and certifications',
+      'Self-paced online AI courses, including ChatGPT Mastery and AI for Beginners, with templates, quizzes and completion certificates',
     features: [
-      'AI/ML courses',
-      'Hands-on labs',
-      'Industry certifications',
-      'Expert instructors',
+      'ChatGPT Mastery for Professionals',
+      'AI for Beginners (Zero to Hero)',
+      '90+ ready-to-use templates',
+      'Lifetime access and certificate',
     ],
   },
   {
@@ -73,12 +74,12 @@ const platforms = [
     icon: Monitor,
     color: '#6D28D9',
     description:
-      'Enterprise learning management system for corporate training and skill development',
+      'Self-paced, AI-powered learning platform for IT upskilling and career growth: AWS, DevOps, Java, AI and ML, React and Python',
     features: [
-      'Custom course creation',
-      'Progress tracking',
-      'Team management',
-      'Analytics dashboard',
+      'Self-paced IT courses',
+      'Lifetime access',
+      'Certificate on completion',
+      'Free to register',
     ],
   },
   {
@@ -107,6 +108,20 @@ const platforms = [
       'Intelligent job matching',
       'Interview preparation tools',
       'Career readiness scoring',
+    ],
+  },
+  {
+    title: 'ResumetoRecruiters (R2R)',
+    url: 'resumetorecruiters.com',
+    icon: Mail,
+    color: '#0EA5E9',
+    description:
+      'Send your resume directly to 136+ verified IT recruiters with ready-made templates and send tracking',
+    features: [
+      '136+ verified IT recruiters',
+      'Pre-written email templates',
+      'Send history and analytics',
+      'Free plan to get started',
     ],
   },
 ];
